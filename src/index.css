@@ -1,0 +1,77 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: inherit;
+}
+
+body {
+  background-color: #faf7f3;
+}
+.title {
+  display: flex;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  margin-top: 0.75em;
+  font-size: 2rem;
+  color: #d9a299;
+}
+.lists {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin: 4rem;
+  background-color: #f0e4d3;
+}
+
+.cars-searched {
+  font-size: 1rem;
+}
+.cars-searched ul {
+  padding: 2rem;
+  display: flex;
+  text-decoration: none;
+  list-style: none;
+  align-items: start;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1rem;
+  max-height: 500px;
+  overflow-y: auto;
+  overflow-x: auto;
+}
+.cars-searched li {
+  border: none;
+  background-color: #dcc5b2;
+  border-radius: 1em;
+  display: flex;
+  width: 20rem;
+  height: 3rem;
+  padding: 1.25em;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cars-searched ul button {
+  background-color: #d9a299;
+  border: none;
+  border-radius: 100%;
+  padding: 6px 9px;
+  cursor: pointer;
+}
+
+.car-list {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+}
+
+.input {
+  text-align: center;
+  margin-top: 0.5em;
+  border: none;
+  border-radius: 1em;
+  width: 15rem;
+  height: 2rem;
+  background-color: #d9a299;
+}
